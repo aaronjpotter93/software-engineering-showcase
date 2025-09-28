@@ -1,0 +1,93 @@
+/* Custom CSS to complement Bootstrap */
+:root {
+  --primary-50: #eff6ff;
+  --primary-100: #dbeafe;
+  --primary-500: #3b82f6;
+  --primary-600: #2563eb;
+  --primary-800: #1e40af;
+  --secondary-500: #8b5cf6;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-900: #111827;
+  --green-600: #059669;
+  --red-600: #dc2626;
+  --yellow-500: #eab308;
+  --blue-600: #2563eb;
+  --purple-600: #9333ea;
+}
+
+body {
+  background-color: var(--gray-50);
+}
+
+/* Custom component styles */
+.metric-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+/* Custom sidebar styling */
+.sidebar-custom {
+  background: linear-gradient(to bottom right, var(--primary-500), var(--secondary-500));
+  min-height: 100vh;
+}
+
+.sidebar-custom .nav-link {
+  color: white !important;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+}
+
+.sidebar-custom .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-custom .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-left: 4px solid white;
+}
+
+.sidebar-custom .nav-link:not(.active):hover {
+  border-left: 4px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Custom colors for priority indicators */
+.priority-high { background-color: var(--red-600); }
+.priority-medium { background-color: var(--yellow-500); }
+.priority-low { background-color: var(--green-600); }
+
+/* Custom icon backgrounds */
+.icon-bg-primary { background-color: var(--primary-100); }
+.icon-bg-secondary { background-color: var(--secondary-500); }
+.icon-bg-green { background-color: #dcfce7; }
+.icon-bg-blue { background-color: #dbeafe; }
+.icon-bg-purple { background-color: #f3e8ff; }
+
+/* Remove default link styling */
+a {
+  text-decoration: none;
+}
+
+/* Custom button styles */
+.btn-custom-primary {
+  background-color: var(--primary-500);
+  border-color: var(--primary-500);
+  color: white;
+}
+
+.btn-custom-primary:hover {
+  background-color: var(--primary-600);
+  border-color: var(--primary-600);
+  color: white;
+}

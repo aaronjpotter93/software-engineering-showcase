@@ -1,0 +1,397 @@
+MJ Logistics Gaming Company
+Software Project Template
+Web-Based Customer Relationship Management (CRM) System
+Aaron
+December 2024
+Version 2.0 - Vue.js Prototype + Spring Boot Backend
+
+CONTENTS
+A.	Introduction	3
+A1. Introduction and Purpose Statement	3
+A2. Overview of the Problems	3
+A3. Goals and Objectives	3
+A4. Prerequisites	3
+A5. Scope	3
+A6. Environment	3
+B.	Requirements	4
+Business Requirements	4
+User Requirements	4
+Functional Requirements	4
+Non-Functional Requirements	4
+C.	Software Development Methodology	4
+C1. Advantages and Disadvantages	4
+Advantages of the Agile Method	4
+Disadvantages of the Agile Method	4
+Advantages of Waterfall Method	4
+Disadvantages of Waterfall Method	4
+C2. Best suited	5
+D.	Create Two Representations of the Software Solution	5
+Representation 1	5
+Representation 2	5
+E.	Testing	6
+Test Name 1	6
+Test Name 2	7
+Test Name 3	8
+F.	Sources	8
+
+A. INTRODUCTION
+
+A1. INTRODUCTION AND PURPOSE STATEMENT
+The proposed system is a comprehensive web-based Customer Relationship Management (CRM) solution designed specifically for MJ Logistics Gaming Company. This system consists of a Vue.js frontend prototype (currently implemented) and a planned Spring Boot backend that will provide enterprise-grade functionality. The primary purpose is to consolidate the company's disconnected manual and automated processes into a unified, scalable system that can support the company's rapid growth while maintaining data integrity and providing comprehensive reporting capabilities.
+
+A2. OVERVIEW OF THE PROBLEMS
+MJ Logistics Gaming Company is currently facing several critical challenges that are impeding their business operations and growth potential:
+
+• **Disconnected Systems**: The company operates with a fragmented set of custom-built tools, spreadsheets, and database management systems that are not integrated, leading to data silos and inefficiencies.
+
+• **Manual Processes**: Many critical business processes rely on manual steps and processes, which are time-consuming, error-prone, and difficult to scale.
+
+• **Geographic Dispersion**: With team members working across multiple offices and remotely, there is no centralized system for collaboration and data sharing.
+
+• **Scalability Issues**: The current systems cannot handle the company's 42% sales growth over the past two years, leading to bottlenecks and operational inefficiencies.
+
+• **Limited Reporting**: The lack of integrated data makes it difficult to generate comprehensive reports and gain insights into business performance.
+
+The proposed CRM solution will address these problems by providing a unified platform that consolidates all customer data, automates key processes, enables remote collaboration, scales with business growth, and delivers comprehensive reporting capabilities.
+
+A3. GOALS AND OBJECTIVES
+**Primary Goals:**
+• Consolidate all customer and business information into a single, accessible system
+• Streamline sales processes and improve efficiency
+• Provide comprehensive reporting and analytics capabilities
+• Enable seamless collaboration among remote and on-site team members
+• Support the company's continued growth and expansion
+
+**Specific Objectives:**
+• Reduce manual data entry by 80% through automation and integration
+• Improve customer response time by 60% through centralized ticketing and communication
+• Increase sales team productivity by 40% through streamlined opportunity management
+• Provide real-time visibility into sales pipeline and forecasting
+• Ensure 99.9% system uptime and data security compliance
+• Support 2,000 users with 500 concurrent users during peak times
+
+A4. PREREQUISITES
+Number	Prerequisite	Description	Completion Date
+1	Vue.js Frontend Prototype	Complete Vue.js CRM prototype with all core modules	✅ COMPLETED
+2	Spring Boot Backend Setup	Initialize Spring Boot project with Java 17+	Week 2
+3	Database Schema Design	Design PostgreSQL database schema with JPA entities	Week 4
+4	API Development	Implement RESTful API endpoints for all CRM modules	Week 6
+5	Security Implementation	Implement JWT authentication and role-based access control	Week 8
+6	Frontend-Backend Integration	Connect Vue.js frontend to Spring Boot APIs	Week 10
+7	Testing & Optimization	Comprehensive testing and performance optimization	Week 12
+8	Production Deployment	Deploy to production environment with monitoring	Week 14
+
+A5. SCOPE
+**What the proposed solution will cover:**
+• Complete customer relationship management including contact and business entity management
+• Sales tracking, opportunity management, and pipeline visualization
+• Ticketing system for customer interactions and support requests
+• Order management, quoting, and contract management
+• Comprehensive reporting and analytics with customizable dashboards
+• User management with role-based access control
+• Integration with email systems and calendar applications
+• Mobile and tablet application support
+• Data export/import capabilities with validation
+• Audit trails and data versioning
+• Enterprise-grade Spring Boot backend with PostgreSQL database
+• JWT-based authentication and authorization
+• RESTful API with comprehensive documentation
+
+**What the proposed solution will NOT cover:**
+• Financial accounting and ERP functionality
+• Human resources management
+• Inventory management beyond basic product availability
+• Marketing automation campaigns
+• Social media integration
+• Advanced business intelligence beyond CRM data
+
+A6. ENVIRONMENT
+**Front-End Environment:**
+• Web-based Vue.js application accessible through modern browsers (Chrome, Firefox, Edge, Safari)
+• Responsive design supporting desktop, tablet, and mobile devices
+• Progressive Web App (PWA) capabilities for mobile users
+• Cross-platform compatibility (Windows, macOS, iOS, Android)
+• Bootstrap 5 styling with custom CSS enhancements
+
+**Back-End Environment:**
+• Spring Boot 3.x with Java 17+ for robust API server
+• PostgreSQL database for production data storage
+• Redis for caching and performance optimization
+• RESTful API architecture with OpenAPI documentation
+• JWT-based authentication and security
+• Docker containerization for deployment
+• Load balancing for high availability
+• CDN for global performance optimization
+
+B. REQUIREMENTS
+
+**BUSINESS REQUIREMENTS**
+The CRM system will address the critical business requirement of **Sales Tracking and Pipeline Management**. Currently, the company lacks visibility into their sales processes and cannot effectively track opportunities from initial contact to closure. The solution will implement comprehensive sales tracking that includes lead qualification, opportunity scoring, pipeline visualization, and win/loss analysis. This will enable sales managers to make data-driven decisions, identify bottlenecks in the sales process, and optimize resource allocation to maximize revenue generation.
+
+**USER REQUIREMENTS**
+The system will address the **Multi-Platform Accessibility** requirement by providing a seamless user experience across all devices and operating systems. With 2,000 users working across multiple offices and remotely, the solution must support the latest versions of Chrome, Firefox, Edge, Safari, iOS, and Android systems. The Vue.js interface will be responsive and intuitive, ensuring that users can access critical CRM functions regardless of their location or device, while maintaining consistent functionality and data synchronization across all platforms.
+
+**FUNCTIONAL REQUIREMENTS**
+The **Ticketing System** requirement will be addressed through a comprehensive workflow management system that tracks every customer interaction. Each communication and inquiry will be assigned a unique ticket number, with full audit trails including timestamps, user actions, and follow-up requirements. The system will integrate with email systems to automatically capture and categorize communications, while providing workflow automation for routing tickets to appropriate team members based on issue type, priority, and expertise required.
+
+**NON-FUNCTIONAL REQUIREMENTS**
+The **Data Security and Compliance** requirement will be addressed through robust security measures including JWT-based authentication, role-based access control, data encryption at rest and in transit, and comprehensive audit logging. The system will ensure all data is housed within the United States as required, with strict controls on data processing and sharing. The solution will implement "soft delete" capabilities for data retention compliance while maintaining data integrity and providing granular permission controls based on user roles and organizational hierarchy.
+
+C. SOFTWARE DEVELOPMENT METHODOLOGY
+
+C1. ADVANTAGES AND DISADVANTAGES
+
+**ADVANTAGES OF THE AGILE METHOD**
+• **Rapid Iteration**: Agile allows for quick development cycles (2-4 weeks) enabling the team to deliver working features quickly and gather user feedback for continuous improvement.
+
+• **Flexibility**: The methodology accommodates changing requirements and priorities, which is crucial for a CRM system where business needs may evolve during development.
+
+• **User Involvement**: Regular stakeholder demos and feedback sessions ensure the final product meets actual business needs rather than assumed requirements.
+
+**DISADVANTAGES OF THE AGILE METHOD**
+• **Scope Creep**: Without strict sprint boundaries, additional features may be added continuously, potentially delaying core functionality delivery.
+
+• **Documentation Gaps**: The focus on working software over comprehensive documentation may lead to insufficient technical documentation for future maintenance.
+
+• **Resource Intensity**: Daily stand-ups and frequent stakeholder meetings require significant time commitment from team members and business stakeholders.
+
+**ADVANTAGES OF WATERFALL METHOD**
+• **Clear Milestones**: Well-defined phases with specific deliverables provide clear project progress indicators and stakeholder expectations.
+
+• **Comprehensive Documentation**: Extensive upfront planning results in detailed technical specifications and user documentation.
+
+• **Predictable Timeline**: Fixed scope and sequential phases enable accurate project scheduling and resource allocation.
+
+**DISADVANTAGES OF WATERFALL METHOD**
+• **Rigid Requirements**: Once requirements are finalized, changes become expensive and time-consuming to implement.
+
+• **Late Testing**: Testing occurs only at the end, potentially leading to costly rework if major issues are discovered late in the project.
+
+• **Limited User Feedback**: Users cannot see working software until the final phase, reducing opportunities for requirement validation and improvement.
+
+C2. BEST SUITED
+The **Agile methodology is the best software development approach** for this CRM project due to several critical factors:
+
+• **Complex Requirements**: CRM systems have inherently complex requirements that often evolve as users interact with the system. Agile's iterative approach allows for requirement refinement based on actual user feedback.
+
+• **Stakeholder Engagement**: With 2,000 potential users across multiple departments, Agile's emphasis on regular stakeholder involvement ensures the system meets diverse business needs.
+
+• **Integration Complexity**: The need to integrate Vue.js frontend with Spring Boot backend and accommodate future integrations requires flexibility that Agile provides through its adaptive planning approach.
+
+• **Business Growth**: Given the company's 42% sales growth, the CRM system must be adaptable to changing business processes and requirements, which aligns perfectly with Agile's evolutionary development model.
+
+D. CREATE TWO REPRESENTATIONS OF THE SOFTWARE SOLUTION
+
+**REPRESENTATION 1**
+**System Architecture Diagram**
+
+```
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   Web Browser   │    │   Mobile App    │    │   Tablet App    │
+│   (Vue.js App)  │    │   (Responsive)  │    │   (Responsive)  │
+│   Chrome,       │    │                 │    │                 │
+│    Firefox,     │    │                 │    │                 │
+│    Edge, Safari)│    │                 │    │                 │
+└─────────┬───────┘    └─────────┬───────┘    └─────────┬───────┘
+          │                      │                      │
+          └──────────────────────┼──────────────────────┘
+                                 │
+                    ┌─────────────▼─────────────┐
+                    │      Load Balancer        │
+                    │      (HAProxy/Nginx)      │
+                    └─────────────┬─────────────┘
+                                  │
+                    ┌─────────────▼─────────────┐
+                    │    Vue.js Frontend        │
+                    │    (Single Page App)      │
+                    └─────────────┬─────────────┘
+                                  │
+                    ┌─────────────┬─────────────┐
+                    │             │             │
+          ┌─────────▼─────────┐   │   ┌─────────▼─────────┐
+          │   API Gateway     │   │   │   Authentication  │
+          │   (Rate Limiting, │   │   │   Service         │
+          │    Routing)       │   │   │   (JWT, OAuth)    │
+          └─────────┬─────────┘   │   └─────────┬─────────┘
+                    │             │             │
+                    └─────────────┼─────────────┘
+                                  │
+                    ┌─────────────▼─────────────┐
+                    │    Spring Boot API       │
+                    │    (Microservices)       │
+                    │  • Contact Management    │
+                    │  • Sales Tracking        │
+                    │  • Ticketing System      │
+                    │  • Order Management      │
+                    └─────────────┬─────────────┘
+                                  │
+                    ┌─────────────▼─────────────┐
+                    │    Data Layer            │
+                    │  • PostgreSQL Database   │
+                    │  • Redis Cache           │
+                    │  • File Storage          │
+                    └─────────────┬─────────────┘
+                                  │
+                    ┌─────────────▼─────────────┐
+                    │    Integration Layer     │
+                    │  • MS Exchange API       │
+                    │  • Email Service         │
+                    │  • Third-party APIs      │
+                    └─────────────────────────┘
+```
+
+This architecture diagram illustrates the multi-layered approach of the CRM system, showing how the Vue.js frontend connects through load balancing to the Spring Boot application layer, which processes business logic through microservices and accesses data through a robust data layer with integration capabilities.
+
+**REPRESENTATION 2**
+**Entity Relationship Diagram (ERD)**
+
+```
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│    Business     │    │     Contact     │    │     User        │
+│                 │    │                 │    │                 │
+│ • business_id   │◄───┤ • contact_id    │◄───┤ • user_id       │
+│ • name          │    │ • first_name    │    │ • username      │
+│ • address       │    │ • last_name     │    │ • email         │
+│ • phone         │    │ • email         │    │ • role_id       │
+│ • industry      │    │ • phone         │    │ • department    │
+│ • status        │    │ • business_id   │    │ • last_login    │
+│ • created_date  │    │ • role          │    │ • created_date  │
+│ • updated_date  │    │ • created_date  │    │ • status        │
+└─────────────────┘    │ • updated_date  │    └─────────────────┘
+                       └─────────────────┘
+                                │
+                                │
+                       ┌────────▼────────┐    ┌─────────────────┐
+                       │    Ticket       │    │   Opportunity   │
+                       │                 │    │                 │
+                       │ • ticket_id     │    │ • opp_id        │
+                       │ • contact_id    │    │ • contact_id    │
+                       │ • user_id       │    │ • user_id       │
+                       │ • subject       │    │ • title         │
+                       │ • description   │    │ • value         │
+                       │ • priority      │    │ • stage         │
+                       │ • status        │    │ • probability   │
+                       │ • created_date  │    │ • close_date    │
+                       │ • updated_date  │    │ • created_date  │
+                       └─────────────────┘    └─────────────────┘
+                                │
+                                │
+                       ┌────────▼────────┐    ┌─────────────────┐
+                       │    Order        │    │     Quote       │
+                       │                 │    │                 │
+                       │ • order_id      │    │ • quote_id      │
+                       │ • contact_id    │    │ • contact_id    │
+                       │ • opp_id        │    │ • opp_id        │
+                       │ • total_amount  │    │ • total_amount  │
+                       │ • status        │    │ • status        │
+                       │ • order_date    │    │ • valid_until   │
+                       │ • delivery_date │    │ • created_date  │
+                       └─────────────────┘    └─────────────────┘
+```
+
+This ERD shows the core data relationships in the CRM system, demonstrating how businesses, contacts, users, tickets, opportunities, orders, and quotes are interconnected, forming the foundation for comprehensive customer relationship management and sales tracking.
+
+E. TESTING
+
+**TEST NAME 1: Vue.js Frontend Functionality**
+**Requirement to be tested:**
+The Vue.js frontend must render all CRM modules correctly and provide responsive navigation between sections.
+
+**Preconditions:**
+• Vue.js application is running in development mode
+• All dependencies are installed and configured
+• Modern web browser is available for testing
+
+**Steps:**
+1. Navigate to the Dashboard section
+2. Verify all metric cards display correctly
+3. Test navigation to Contacts section
+4. Verify contact list renders with sample data
+5. Test navigation to Businesses section
+6. Verify business list displays correctly
+7. Test responsive design on different screen sizes
+8. Verify Bootstrap styling is consistent across all components
+
+**Expected results:**
+• All CRM modules render without errors
+• Navigation between sections works smoothly
+• Responsive design adapts to different screen sizes
+• Bootstrap styling is consistent and professional
+• Component interactions respond correctly to user input
+
+**Pass/Fail:**
+The test passes when all Vue.js components render correctly, navigation functions properly, responsive design works on all screen sizes, and styling is consistent throughout the application. The test fails if any components fail to render, navigation is broken, responsive design doesn't work, or styling is inconsistent.
+
+**TEST NAME 2: Spring Boot API Integration (When Implemented)**
+**Requirement to be tested:**
+The Spring Boot backend must provide RESTful API endpoints for all CRM entities with proper authentication and data validation.
+
+**Preconditions:**
+• Spring Boot application is running
+• PostgreSQL database is accessible
+• JWT authentication is configured
+• Vue.js frontend is ready for API integration
+
+**Steps:**
+1. Test user authentication endpoint
+2. Verify JWT token generation and validation
+3. Test contact management API endpoints
+4. Test business management API endpoints
+5. Test opportunity management API endpoints
+6. Verify data validation and error handling
+7. Test role-based access control
+8. Verify database operations and data persistence
+
+**Expected results:**
+• Authentication endpoints work correctly
+• JWT tokens are properly generated and validated
+• All CRUD operations function for each entity
+• Data validation prevents invalid input
+• Role-based access control works as expected
+• Database operations complete successfully
+
+**Pass/Fail:**
+The test passes when all API endpoints function correctly, authentication works properly, data validation is effective, and database operations complete successfully. The test fails if any endpoints are non-functional, authentication fails, validation is ineffective, or database operations fail.
+
+**TEST NAME 3: End-to-End User Workflow**
+**Requirement to be tested:**
+The complete system must support end-to-end user workflows from frontend to backend, including data persistence and real-time updates.
+
+**Preconditions:**
+• Vue.js frontend is running and connected to Spring Boot backend
+• Database contains sample data
+• User is authenticated with appropriate permissions
+• All CRM modules are functional
+
+**Steps:**
+1. Create a new contact through the Vue.js interface
+2. Verify contact is saved to database via Spring Boot API
+3. Edit the contact information
+4. Verify changes are persisted in database
+5. Create an opportunity associated with the contact
+6. Move opportunity through pipeline stages
+7. Verify all changes are reflected in real-time
+8. Generate a report using the updated data
+
+**Expected results:**
+• Contact creation works end-to-end
+• Data is properly persisted in database
+• Real-time updates work correctly
+• All workflow steps complete successfully
+• Data consistency is maintained across modules
+• Reports generate with accurate information
+
+**Pass/Fail:**
+The test passes when the complete user workflow functions correctly from frontend to backend, data is properly persisted, real-time updates work, and all workflow steps complete successfully. The test fails if any step in the workflow fails, data is not persisted, real-time updates don't work, or workflow completion is unsuccessful.
+
+F. SOURCES
+
+• MJ Logistics Gaming Company. (2024). CRM Requirements: Business Vision Document/Business Requirements.
+• Project Management Institute. (2021). Agile Practice Guide. Project Management Institute.
+• Sommerville, I. (2019). Software Engineering (10th ed.). Pearson Education.
+• Fowler, M. (2018). Refactoring: Improving the Design of Existing Code (2nd ed.). Addison-Wesley.
+• Martin, R. C. (2017). Clean Architecture: A Craftsman's Guide to Software Structure and Design. Prentice Hall.
+• International Organization for Standardization. (2018). ISO/IEC 25010:2011 - Systems and software Quality Requirements and Evaluation (SQuaRE) - System and software quality models.
+• Spring Framework Documentation. (2024). Spring Boot Reference Documentation. Pivotal Software.
+• Vue.js Documentation. (2024). Vue.js 3 Guide. Vue.js Team.
+

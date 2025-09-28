@@ -1,0 +1,309 @@
+MJ Logistics Gaming Company
+PROTOTYPE Design Template
+Web-Based Customer Relationship Management (CRM) System
+Aaron
+December 2024
+Version 2.0 - Vue.js Prototype + Spring Boot Backend
+
+CONTENTS
+A.	Introduction	3
+A1. Introduction and Purpose Statement	3
+A2. Prototype Goals and Scope	3
+A3. Technology Stack for Prototype	3
+A4. Prototype Environment Requirements	3
+B.	Prototype Requirements	4
+B1. Core Features to Demonstrate	4
+B2. User Experience Requirements	4
+B3. Technical Requirements	4
+C.	Development Approach	4
+C1. Rapid Prototyping Strategy	4
+C2. Prototype Development Phases	4
+D.	Prototype Architecture	5
+D1. System Architecture	5
+D2. Data Model for Prototype	5
+E.	Prototype Testing	6
+E1. Feature Validation Tests	6
+E2. User Experience Tests	6
+F.	Prototype Deployment	6
+F1. Local Development Setup	6
+F2. Prototype Data and Scenarios	6
+
+A. INTRODUCTION
+
+A1. INTRODUCTION AND PURPOSE STATEMENT
+This design template focuses on the current Vue.js prototype and planned Spring Boot backend for the CRM system. The prototype demonstrates core capabilities to stakeholders and test users in a working environment. The primary purpose is to validate the technical approach, user experience design, and feature functionality before committing to full-scale development with a robust Java backend.
+
+A2. PROTOTYPE GOALS AND SCOPE
+**Prototype Goals:**
+• Demonstrate all core CRM features in a working Vue.js environment
+• Validate Vue.js + Spring Boot technology stack choices
+• Provide hands-on experience for stakeholders and potential users
+• Identify any technical challenges or design issues early
+• Serve as a foundation for iterative development and refinement
+• Establish the foundation for enterprise-grade Spring Boot backend
+
+**Prototype Scope:**
+• **INCLUDED:** All core CRM modules (contacts, sales, tickets, orders) in Vue.js
+• **INCLUDED:** Responsive web interface for desktop and mobile
+• **INCLUDED:** Sample data and realistic business scenarios
+• **INCLUDED:** Professional Bootstrap 5 styling with custom enhancements
+• **PLANNED:** Spring Boot backend with PostgreSQL database
+• **PLANNED:** JWT authentication and role-based access control
+• **NOT INCLUDED:** Production-scale performance optimization
+• **NOT INCLUDED:** Enterprise security features (until backend integration)
+
+A3. TECHNOLOGY STACK FOR PROTOTYPE
+**Frontend (Current):**
+• Vue 3 with TypeScript for component-based UI
+• Bootstrap 5 for responsive styling and professional appearance
+• Vue Router 4 for navigation
+• Pinia for state management
+• Lucide Vue Next for scalable vector icons
+
+**Backend (Planned):**
+• Spring Boot 3.x with Java 17+ for robust API server
+• PostgreSQL for production database (H2 for development)
+• Spring Security with JWT for authentication
+• Spring Data JPA with Hibernate for data persistence
+• RESTful API architecture with OpenAPI documentation
+
+**Development Tools:**
+• Vite for fast development server
+• ESLint and Prettier for code quality
+• Git for version control
+• Docker for consistent environment
+• Maven or Gradle for Java dependency management
+
+A4. PROTOTYPE ENVIRONMENT REQUIREMENTS
+**Development Environment:**
+• Local development machine (Windows, macOS, or Linux)
+• Node.js 18+ and npm/yarn for frontend
+• Java 17+ and Maven/Gradle for backend
+• Modern web browser (Chrome, Firefox, Edge, Safari)
+• 4GB RAM minimum, 8GB recommended
+• 2GB free disk space
+
+**Prototype Deployment:**
+• Local development server for frontend (Vite)
+• Local Spring Boot server for backend
+• Simple hosting service (Vercel, Netlify) for frontend demo sharing
+• Docker containers for backend deployment
+
+B. PROTOTYPE REQUIREMENTS
+
+B1. CORE FEATURES TO DEMONSTRATE
+**Contact Management:**
+• Create, read, update, delete contacts
+• Associate contacts with businesses
+• Search and filter contacts
+• Basic contact history
+
+**Sales Pipeline:**
+• Create and track opportunities
+• Move opportunities through stages
+• Basic pipeline visualization
+• Simple forecasting
+
+**Ticketing System:**
+• Create support tickets
+• Assign tickets to users
+• Update ticket status
+• Basic ticket workflow
+
+**User Management:**
+• User registration and login (when backend is ready)
+• Role-based access control
+• Basic user profiles
+
+B2. USER EXPERIENCE REQUIREMENTS
+**Interface Design:**
+• Clean, modern design that looks professional
+• Intuitive navigation between modules
+• Responsive design for mobile devices
+• Consistent visual language throughout
+• Professional Bootstrap 5 styling
+
+**User Workflows:**
+• Simple, logical user journeys
+• Minimal clicks to complete common tasks
+• Clear feedback for user actions
+• Helpful error messages
+• Smooth transitions and animations
+
+B3. TECHNICAL REQUIREMENTS
+**Performance:**
+• Page load times under 2 seconds
+• Smooth interactions and animations
+• Responsive to user input
+• Efficient component rendering
+
+**Compatibility:**
+• Works on modern browsers (Chrome, Firefox, Edge, Safari)
+• Mobile-responsive design
+• Cross-platform compatibility
+• Progressive Web App capabilities
+
+C. DEVELOPMENT APPROACH
+
+C1. RAPID PROTOTYPING STRATEGY
+**Development Philosophy:**
+• Build working features quickly
+• Focus on functionality over optimization
+• Iterate based on user feedback
+• Use proven, stable technologies
+• Establish solid foundation for backend integration
+
+**Development Timeline:**
+• Phase 1: Vue.js frontend prototype (COMPLETED)
+• Phase 2: Spring Boot backend development
+• Phase 3: Frontend-backend integration
+• Phase 4: Production features and polish
+
+C2. PROTOTYPE DEVELOPMENT PHASES
+**Phase 1: Vue.js Frontend (COMPLETED)**
+• Vue 3 application setup with TypeScript
+• All CRM modules implemented
+• Bootstrap 5 styling with custom enhancements
+• Responsive design and navigation
+
+**Phase 2: Spring Boot Backend (IN PROGRESS)**
+• Spring Boot project setup and configuration
+• Database schema design with JPA entities
+• RESTful API endpoints for all CRM modules
+• JWT authentication and security
+
+**Phase 3: Integration (PLANNED)**
+• Connect Vue.js frontend to Spring Boot APIs
+• Implement data persistence and state management
+• Add real-time features and notifications
+• Comprehensive error handling
+
+**Phase 4: Production Ready (PLANNED)**
+• Performance optimization and testing
+• Security hardening and vulnerability assessment
+• Production deployment and monitoring
+• User documentation and training materials
+
+D. PROTOTYPE ARCHITECTURE
+
+D1. SYSTEM ARCHITECTURE
+```
+┌─────────────────┐    ┌─────────────────┐
+│   Web Browser   │    │   Mobile Browser│
+│   (Vue.js App)  │    │   (Responsive)  │
+└─────────┬───────┘    └─────────┬───────┘
+          │                      │
+          └──────────────────────┼──────────────────────┐
+                                 │                      │
+                    ┌─────────────▼─────────────┐        │
+                    │    Vue.js Frontend        │        │
+                    │    (Single Page App)     │        │
+                    └─────────────┬─────────────┘        │
+                                  │                      │
+                    ┌─────────────▼─────────────┐        │
+                    │    Spring Boot API       │        │
+                    │    (RESTful Endpoints)   │        │
+                    └─────────────┬─────────────┘        │
+                                  │                      │
+                    ┌─────────────▼─────────────┐        │
+                    │    PostgreSQL Database   │        │
+                    │    (Production Ready)    │        │
+                    └─────────────────────────┘        │
+                                                      │
+                    ┌─────────────────────────────────┘
+                    │
+                    ┌─────────────▼─────────────┐
+                    │    Redis Cache           │
+                    │    (Performance)         │
+                    └─────────────────────────┘
+```
+
+D2. DATA MODEL FOR PROTOTYPE
+**Core Entities:**
+• Users (id, username, email, role, created_at)
+• Businesses (id, name, industry, status, created_at)
+• Contacts (id, first_name, last_name, email, business_id, created_at)
+• Opportunities (id, title, value, stage, contact_id, user_id, created_at)
+• Tickets (id, subject, description, status, contact_id, user_id, created_at)
+
+**Relationships:**
+• Users can have multiple contacts, opportunities, and tickets
+• Businesses can have multiple contacts
+• Contacts can have multiple opportunities and tickets
+• Proper foreign key relationships with JPA annotations
+
+E. PROTOTYPE TESTING
+
+E1. FEATURE VALIDATION TESTS
+**Test 1: Vue.js Frontend Functionality**
+• Verify all CRM modules render correctly
+• Test navigation between sections
+• Verify responsive design on different screen sizes
+• Test component interactions and state management
+
+**Test 2: Contact Management (Frontend)**
+• Create new contact with all required fields
+• Edit existing contact information
+• Delete contact and verify removal
+• Search and filter contacts
+
+**Test 3: Sales Pipeline (Frontend)**
+• Create new opportunity
+• Move opportunity through stages
+• Update opportunity details
+• View pipeline summary
+
+E2. USER EXPERIENCE TESTS
+**Navigation Test:**
+• Navigate between all major sections
+• Verify routing and navigation state
+• Test mobile responsiveness
+• Verify Bootstrap styling consistency
+
+**Workflow Test:**
+• Complete end-to-end user journeys
+• Verify data consistency across modules
+• Test error handling and user feedback
+• Verify responsive behavior
+
+F. PROTOTYPE DEPLOYMENT
+
+F1. LOCAL DEVELOPMENT SETUP
+**Frontend Setup:**
+1. Navigate to crm-vue directory
+2. Install dependencies: `npm install`
+3. Start development server: `npm run dev`
+4. Access application in web browser
+
+**Backend Setup (When Ready):**
+1. Navigate to backend directory
+2. Install Java 17+ and Maven/Gradle
+3. Start Spring Boot application
+4. Configure database connection
+
+**Environment Variables:**
+• Frontend: Vite configuration
+• Backend: Database connection string, JWT secret key, port configuration
+
+F2. PROTOTYPE DATA AND SCENARIOS
+**Sample Data:**
+• 5-10 sample businesses
+• 20-30 sample contacts
+• 15-20 sample opportunities
+• 10-15 sample tickets
+• 3-5 sample users with different roles
+
+**Prototype Scenarios:**
+• Sales representative managing pipeline
+• Customer service agent handling tickets
+• Manager reviewing reports and analytics
+• Admin managing users and system settings
+
+**Prototype Script:**
+• 5-10 minute guided tour of features
+• Hands-on interaction with key functions
+• Q&A session for stakeholders
+• Feedback collection for improvements
+• Discussion of Spring Boot backend plans
+
+This prototype-focused template emphasizes the current Vue.js implementation while planning for a robust Spring Boot backend. The goal is to create a compelling demonstration that validates the technical approach and user experience design, while establishing the foundation for enterprise-grade backend development.
